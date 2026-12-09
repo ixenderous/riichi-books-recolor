@@ -4,6 +4,12 @@ Custom dark mode and tile recolours of **Riichi Book I** by Daina Chiba.
 
 This repository contains modified versions of the original book, intended to provide alternative colour schemes that are more comfortable to read on screens and make tile suits easier to distinguish.
 
+## Preview
+
+The following image shows the colour schemes used for the three numbered tile suits in the gradients variant:
+
+![Preview of the recoloured manzu, pinzu, and souzu tiles, showing the colour gradients from 1 to 9](assets/gradient-tiles.png)
+
 ## Editions
 
 - **RiichiBook1-dark.pdf** — Dark mode recolour of the original book.
